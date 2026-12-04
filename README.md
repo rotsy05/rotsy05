@@ -26,7 +26,7 @@ Projets à la croisée de l'ingénierie aéronautique et du développement logic
 | Projet | Description | Stack |
 | :--- | :--- | :--- |
 | **Affichage NOTAM & météo** | Écran d'information vol d'un aérodrome, en service depuis juillet 2024 : récupération automatique des NOTAM par mail, ajout des METAR/TAF et génération d'une page affichée en continu.<br>**[Voir le projet →](https://github.com/rotsy05/notam-display)** | `Python` · `IMAP` · `requests` · `HTML/CSS` · `pytest` |
-| **Bloomie** | Extension Chrome : to-do list gamifiée, chaque tâche terminée fait pousser une fleur (en ligne).<br>**[Voir le projet →](https://github.com/rotsy05/bloomie)** | `JavaScript` · `HTML/CSS` |
+| **Bloomie** | Extension Chrome : to-do list gamifiée, chaque tâche terminée fait pousser une fleur (publiée sur le Chrome Web Store).<br>**[▶ Installer l'extension](https://chromewebstore.google.com/detail/bloomie/dkecjlhmghbhecajkjialbkoddfjbcfn)** · **[Voir le projet →](https://github.com/rotsy05/bloomie)** | `JavaScript` · `HTML/CSS` |
 | **Clipsy** | Extension Chrome : ouverture en un clic de groupes d'onglets thématiques (en développement). | `JavaScript` |
 
 ### Systèmes embarqués & aéronautique
