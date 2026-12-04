@@ -1,6 +1,6 @@
 # Rotsy Radaniela
 
-**Élève ingénieure en aéronautique (ESTACA) · IA appliquée, automatisation, systèmes embarqués**
+**Élève ingénieure en aéronautique (ESTACA) · systèmes embarqués, IA appliquée, automatisation**
 
 Projets à la croisée de l'ingénierie aéronautique et du développement logiciel.
 
